@@ -38,3 +38,12 @@ format any agent can honor, verified by skillkit.
 ## License
 
 Apache-2.0
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Skill definition and trigger contract | `SKILL.md` |
+| Handoff schema | `references/handoff-schema.md` |
+| Handoff script | `scripts/handoff.sh` |
+| Usage and background | `README.md` |

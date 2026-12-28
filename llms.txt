@@ -1,0 +1,8 @@
+# memory-handoff-skill
+
+> An agent skill for portable session handoff: one plaintext markdown file per project, read at session start and rewritten at session end, so any agent CLI picks up mid-thought instead of cold.
+
+- [README.md](README.md)
+- [SKILL.md](SKILL.md)
+- [handoff-schema.md](references/handoff-schema.md)
+- [handoff.sh](scripts/handoff.sh)
